@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; worker-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>L&amp;F</title>
+  <style>
+    html, body { margin: 0; background: #141414; color: #fff; height: 100%; font: 1rem system-ui, sans-serif; }
+    main { display: grid; place-content: center; min-height: 100%; padding: 1.5rem; box-sizing: border-box; text-align: center; }
+    strong { color: #ff4773; font-size: 2rem; }
+    iframe { display: block; width: 100%; height: 100%; border: 0; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main id="entrada">
+    <strong>L&amp;F</strong>
+    <p id="estado" role="status">Abra o link privado completo para ver o site.</p>
+  </main>
+  <iframe id="site" title="Letícia e Flávio" allow="autoplay; fullscreen" referrerpolicy="no-referrer" hidden></iframe>
+  <script type="module" src="./acesso.js"></script>
+</body>
+</html>
